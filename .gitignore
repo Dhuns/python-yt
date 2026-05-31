@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# App output
+downloads/
+*.pdf
+history.json
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# OS
+.DS_Store

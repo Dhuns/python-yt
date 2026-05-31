@@ -1,0 +1,6 @@
+customtkinter
+yt-dlp
+google-genai
+Pillow
+requests
+fpdf2
